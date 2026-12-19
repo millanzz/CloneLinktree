@@ -20,13 +20,16 @@ Este projeto recria a ideia de uma página de links pessoais, com uma apresenta�
 - Links para projetos pessoais.
 - Atalhos para redes sociais.
 - Ícones fornecidos pelo Font Awesome.
-- Elementos visuais decorativos no fundo.
+- Visual **liquid glass**: refração real nas bordas do vidro (mapa de deslocamento SVG gerado por JavaScript), leve aberração cromática e brilho que acompanha o cursor.
+- Fallback em vidro fosco para navegadores sem suporte a `backdrop-filter: url()` (Safari e Firefox).
+- Fundo com textura e luzes animadas, respeitando `prefers-reduced-motion`.
 
 ## 🧰 Tecnologias
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="42" alt="HTML5" title="HTML5"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="42" alt="CSS3" title="CSS3"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42" alt="JavaScript" title="JavaScript"/>
 </p>
 
 <p align="center">
@@ -46,6 +49,8 @@ A página utiliza arquivos locais de imagem e estilo, além do carregamento do F
 - Estilização e posicionamento com CSS.
 - Criação de links e navegação externa.
 - Uso de bibliotecas de ícones.
+- Filtros SVG (`feDisplacementMap`) combinados com `backdrop-filter`.
+- Geração de imagens com Canvas.
 
 ---
 
