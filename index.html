@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#061a22">
+  <title>Gustavo Millan · Links</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/manrope@5/index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fundo: textura + luzes em movimento -->
+  <div class="scene" aria-hidden="true">
+    <div class="scene__image"></div>
+    <div class="scene__glow scene__glow--a"></div>
+    <div class="scene__glow scene__glow--b"></div>
+    <div class="scene__glow scene__glow--c"></div>
+    <div class="scene__vignette"></div>
+  </div>
+
+  <main class="card glass" data-glass="card">
+    <header class="header">
+      <div class="avatar glass" data-glass="round">
+        <img src="foto.png" alt="Foto de Gustavo Millan">
+      </div>
+
+      <h1>Gustavo Millan</h1>
+      <p class="subtitle">Aqui estão alguns dos meus primeiros projetos pessoais 👇🤗</p>
+    </header>
+
+    <nav class="links" aria-label="Projetos">
+      <a class="link glass" data-glass="pill" href="https://millanzz.github.io/GameMarioWEB/" target="_blank" rel="noopener">
+        <span class="link__icon"><i class="fa-solid fa-gamepad"></i></span>
+        <span class="link__label">Game Mario Web</span>
+        <span class="link__arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+
+      <a class="link glass" data-glass="pill" href="https://millanzz.github.io/CalculadoraIMC/" target="_blank" rel="noopener">
+        <span class="link__icon"><i class="fa-solid fa-calculator"></i></span>
+        <span class="link__label">Calculadora de IMC</span>
+        <span class="link__arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+
+      <a class="link glass" data-glass="pill" href="https://millanzz.github.io/LoginFacebook/" target="_blank" rel="noopener">
+        <span class="link__icon"><i class="fa-solid fa-right-to-bracket"></i></span>
+        <span class="link__label">Login Facebook</span>
+        <span class="link__arrow"><i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+    </nav>
+
+    <footer class="social">
+      <a class="social__btn glass" data-glass="round" href="https://www.linkedin.com/in/gustavo-millan-" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in"></i>
+      </a>
+      <a class="social__btn glass" data-glass="round" href="https://www.instagram.com/seu-perfil" target="_blank" rel="noopener" aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a class="social__btn glass" data-glass="round" href="https://github.com/millanzz" target="_blank" rel="noopener" aria-label="GitHub">
+        <i class="fa-brands fa-github"></i>
+      </a>
+    </footer>
+  </main>
+
+  <!-- Filtros SVG de refração são gerados aqui pelo script -->
+  <svg class="glass-defs" width="0" height="0" aria-hidden="true">
+    <defs id="glass-defs"></defs>
+  </svg>
+
+  <script src="script.js"></script>
+</body>
+</html>
